@@ -1,0 +1,24 @@
+# Optional. The gallery works with no .htaccess at all — this only adds long-cache
+# headers for content-addressed assets and compression. Place inside the gallery's
+# own folder (e.g. /fotos/boda/.htaccess), not your site root.
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  # media/ and assets/ filenames are content-hashed — safe to cache for a year.
+  <FilesMatch "\.(avif|webp|jpg|jpeg|png|svg|js|css)$">
+    ExpiresDefault "access plus 1 year"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    ExpiresDefault "access plus 1 hour"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json
+</IfModule>
+
+# --- Optional password protection (see docs/WEBMASTER.md "Password-protecting a gallery") ---
+# AuthType Basic
+# AuthName "Restricted Gallery"
+# AuthUserFile /home/YOUR_CPANEL_USER/.htpasswds/fotos/boda/passwd
+# Require valid-user

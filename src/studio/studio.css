@@ -1,0 +1,149 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #1a1a1a;
+  color: #f0f0f0;
+  min-width: 1024px;
+}
+
+.lm-studio {
+  padding: 1rem 1.5rem;
+}
+
+.lm-studio__header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.lm-studio__header nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.lm-studio__header nav button.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.lm-error {
+  color: #ff8080;
+}
+
+.lm-warning {
+  color: #ffcf80;
+}
+
+.lm-disclaimer {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+fieldset {
+  margin-bottom: 1rem;
+  border-color: #444;
+}
+
+fieldset label {
+  display: block;
+  margin: 0.4rem 0;
+}
+
+.lm-dropzone {
+  border: 2px dashed #555;
+  padding: 1.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.lm-dropzone--active {
+  border-color: #8ab4f8;
+}
+
+.lm-editor__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lm-editor__item {
+  position: relative;
+}
+
+.lm-editor__thumb {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  cursor: grab;
+}
+
+.lm-editor__thumb img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+}
+
+.lm-badge--warning {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  background: #b45309;
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.lm-editor__remove {
+  width: 100%;
+  font-size: 0.75rem;
+}
+
+.lm-drawer {
+  position: fixed;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 320px;
+  background: #222;
+  padding: 1rem;
+  overflow-y: auto;
+  border-left: 1px solid #444;
+}
+
+.lm-drawer label {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.lm-build__actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.lm-build__progress {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.lm-build__viewport-toggle {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.lm-errors {
+  color: #ff8080;
+}
+
+.lm-warnings {
+  color: #ffcf80;
+}
